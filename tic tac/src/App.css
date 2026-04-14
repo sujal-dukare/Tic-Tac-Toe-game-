@@ -1,0 +1,22 @@
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+button {
+  height: 80px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.reset {
+  padding: 10px 20px;
+}
